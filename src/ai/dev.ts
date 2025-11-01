@@ -1,1 +1,5 @@
-// Flows will be imported for their side effects in this file.
+import { config } from 'dotenv';
+config();
+
+import '@/ai/flows/extract-content-from-resume.ts';
+import '@/ai/flows/select-representative-projects.ts';

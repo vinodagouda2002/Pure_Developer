@@ -1,3 +1,22 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "project-rfid",
+      "description": "RFID Attendance Management System",
+      "imageUrl": "https://images.unsplash.com/photo-1577035300915-24a6b4d5a586?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8YXR0ZW5kYW5jZSUyMHN5c3RlbXxlbnwwfHx8fDE3NjIwMjk2MTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "attendance system"
+    },
+    {
+      "id": "project-vihar",
+      "description": "Vihar - Vehicle Rental Platform",
+      "imageUrl": "https://images.unsplash.com/photo-1578163634353-57230c3e1e9d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx2ZWhpY2xlJTIwcmVudGFsfGVufDB8fHx8MTc2MjAyOTYxNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "vehicle rental"
+    },
+    {
+      "id": "project-ticket",
+      "description": "Ticket Management Interface",
+      "imageUrl": "https://images.unsplash.com/photo-1618715015812-5ffb8340dbd5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx0aWNrZXRpbmclMjBpbnRlcmZhY2V8ZW58MHx8fHwxNzYyMDI5NjE0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ticketing interface"
+    }
+  ]
 }
